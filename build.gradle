@@ -1,4 +1,6 @@
-# Pull requests
+# Pull requestsplugins {
+    id 'com.android.application' version '8.5.2' apply false
+}
 
 Propose, review, and merge code changes using pull requests to collaborate effectively and maintain code quality.
 
